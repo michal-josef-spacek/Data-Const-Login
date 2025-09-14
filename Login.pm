@@ -45,7 +45,7 @@ sub new {
 	return $self;
 }
 
-sub data {
+sub _data {
 	my $self = shift;
 
 	my $hash_type = $self->{'input_data_struct'}->{'hash_type'};

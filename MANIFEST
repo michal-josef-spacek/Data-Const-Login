@@ -17,5 +17,7 @@ META.yml
 README
 t/Data-Const-Login/01-use.t
 t/Data-Const-Login/02-version.t
+t/Data-Const-Login/03-new.t
+t/Data-Const-Login/04-data.t
 xt/Data-Const-Login/01-pod_coverage.t
 xt/Data-Const-Login/02-pod.t

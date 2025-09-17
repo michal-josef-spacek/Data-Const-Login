@@ -25,9 +25,8 @@ sub new {
 	my ($class, @params) = @_;
 
 	my ($object_params_ar, $other_params_ar) = split_params(
-		['input_data_struct', 'output_isa'], @params);
-	my $self = $class->SUPER::new(@{$other_params_ar},
-		'output_isa' => 'Data::Login');
+		['input_data_struct'], @params);
+	my $self = $class->SUPER::new(@{$other_params_ar});
 
 	# Input data structure.
 	$self->{'input_data_struct'} = {
@@ -45,7 +44,7 @@ sub new {
 	return $self;
 }
 
-sub _data {
+sub data {
 	my $self = shift;
 
 	my $hash_type = $self->{'input_data_struct'}->{'hash_type'};

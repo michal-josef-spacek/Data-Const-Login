@@ -1,0 +1,53 @@
+This file contains message digests of all files listed in MANIFEST,
+signed via the Module::Signature module, version 0.88.
+
+To verify the content in this distribution, first make sure you have
+Module::Signature installed, then type:
+
+    % cpansign -v
+
+It will check each file's integrity, as well as the signature's
+validity.  If "==> Signature verified OK! <==" is not displayed,
+the distribution may already have been compromised, and you should
+not run its Makefile.PL or Build.PL.
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: RIPEMD160
+
+SHA256 c071d71c0859d60f62809660e53a9945f4e32d84fa78cf6e2c5763372aad18db Changes
+SHA256 52120f8e6768f26549eb408451a1c7e7cb7dfa43468d2f1ec4769b699cd87cfb Login.pm
+SHA256 50787823d4f9c232618675d1baf404f9e1b642a3c4123127ec021ee9687b621b MANIFEST
+SHA256 520626c9a41eb3d7d0d1eb6f4686f3f4ebd37664aa4df8a4140212f41c973ef8 META.yml
+SHA256 adb69bb16a44e2f24c40e0722e882aeeb7d4c160ac68d20dc48faee53828fa2e Makefile.PL
+SHA256 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 README
+SHA256 cd5397bbe618f5bbd4e12a33b0cf5d21114e771c2dbd0ce28e2135beb52c35a8 inc/Module/Install.pm
+SHA256 8bd506c33fb78f10f6451413e931ca23541fcc4eebe05fcb7c7c9577341223c4 inc/Module/Install/AuthorRequires.pm
+SHA256 1b5430a46a35142ef8914d8c745196fca825defc9dfa7e389299bf294613825e inc/Module/Install/AuthorTests.pm
+SHA256 798836f9ccb8d204b1be31fc3835631f57e9d818b21a8f0d14bfcfb82ff4a72a inc/Module/Install/Base.pm
+SHA256 d64cd4c16f83c5baf11f64a44bea3a0abc060a49da5aba040f0eb01394bf75ab inc/Module/Install/Can.pm
+SHA256 65d7a6098bf3f829e8c1c2865476d3537aa6f0ad0ffc9149e10812c856529043 inc/Module/Install/Fetch.pm
+SHA256 70c4b77acab3ff51dfb318110369607cb109e1c319459249623b787cf3859750 inc/Module/Install/Makefile.pm
+SHA256 14556386168007ce913e669fc08a332ccdb6140246fd55a90c879b5190c1b57a inc/Module/Install/Metadata.pm
+SHA256 53825bc78e4c910b888160bc148c8bc211be58e02b99c8edcbf4854f95faa049 inc/Module/Install/ReadmeFromPod.pm
+SHA256 4c746c02c5cc19bed4c352e76205b4adff4c45ce8310d71294e1b83c059659c2 inc/Module/Install/Win32.pm
+SHA256 d3d9b4583243c470ae895defa4c44564485b53693cba1c50ab0320768f443e97 inc/Module/Install/WriteAll.pm
+SHA256 c440509f98c4a52fd5276d4c5dcc7fccaa4b82c73a582e3b263e3709baa3cc2d t/Data-Const-Login/01-use.t
+SHA256 89705a7a0bbcde60f9c8956df7f9b5d6079d06c1f4bf59f0b2cf1851804271a7 t/Data-Const-Login/02-version.t
+SHA256 b148563cd7adb542a711ff58e94167e06b7beb9960fcc377faea43853e0fdf7b t/Data-Const-Login/03-new.t
+SHA256 0547e72f691d12f0fdcb6091c0bc33bcf23bc4f8038178727fbb30db90925668 t/Data-Const-Login/04-data.t
+SHA256 661b605bbbdb052604b280442c2172081f6f5877f738b231157fe3c1cacb7ae7 xt/Data-Const-Login/01-pod_coverage.t
+SHA256 63d25230847c4a2293ce8c7060370f50689bbd8f2c41a23f5cf845702306f99f xt/Data-Const-Login/02-pod.t
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBAwAdFiEE7CqvgROezncwcOKionze/HtIOPAFAmjRIVAACgkQonze/HtI
+OPDfrgv/TFzrqMieubi870azgpjU4SWQwQs/bPIqUrZl7yzSqtgKlKUSpobDJSSt
+5HSkp2HK167zFPhOSOH1qhzSpjPeGoFwv0B3kwowPMux+hD1dGxyPft2+G+EyyKW
+X7WFDntW+wBoiO+W4MEM2xtv52tQr7tdozzLxYOtejZAOed/ZPCWrA2v6kDgRRKN
+4cqf0/RAFC2MU7yu/CbNVTNk0THpBPuE8a4E/FCdAjB1lwQwH18KOfPhjJ2l7pMg
+xKznBym5aoVmMDWYPcK6oph3vDMnppAsVUT6T+sSAHn8cQQejc6ua3Z55AqAxY4Q
+8yb+uW4NyPiWfChT5wGubnH42gbbF0eLrGQIkSQFhE7Kybjj/lLGwjpQACAZ2eBR
+i2JoNilSkqgGixpI0jkbqHZr9oZaYASECu0qahY4KW/WTbcjHtjZDmUNqjsEzj/Z
+prtD5KhHOej2kaQhwcvvxs/9hcwmmIuL8yyviQvdtLGPZQ/cN8semIi7oq5Ar0q+
+UsCNt3pt
+=Fo1j
+-----END PGP SIGNATURE-----

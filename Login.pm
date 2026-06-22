@@ -70,3 +70,143 @@ sub data {
 1;
 
 __END__
+
+=encoding utf8
+
+=head1 NAME
+
+Data::Const::Login - Constant data for Data::Login.
+
+=head1 SYNOPSIS
+
+ use Data::Const::Login;
+
+ my $obj = Data::Const::Login->new(%params);
+ my $login = $obj->data;
+
+=head1 DESCRIPTION
+
+This module provides constant login data as a L<Data::Login> instance.
+By default it returns a demo login with a password hash created from the
+configured hash type.
+
+=head1 METHODS
+
+=head2 C<new>
+
+ my $obj = Data::Const::Login->new(%params);
+
+Constructor.
+
+=over 8
+
+=item * C<input_data_struct>
+
+Input data structure for processing. Only valid key is C<hash_type>.
+
+Default value is hash reference with key C<hash_type> containing the result of
+L<Data::Const::HashType/data>.
+
+=back
+
+Returns instance of object.
+
+=head2 C<data>
+
+ my $login = $obj->data;
+
+Get demo data login structure.
+
+Returns L<Data::Login> instance.
+
+=head1 ERRORS
+
+ new():
+         From Class::Utils::set_params():
+                 Unknown parameter '%s'.
+
+         From Mo::utils::Hash:
+                 Parameter 'input_data_struct' must be a hash.
+                         Value: %s
+                         Reference: %s
+                 Parameter 'input_data_struct' doesn't contain keys ('hash_type').
+
+         From Mo::utils:
+                 Parameter 'hash_type' must be a 'Data::HashType' object.
+                         Value: %s
+                         Reference: %s
+
+ data():
+         Cannot use hash type '%s'.
+                 Error: %s
+
+=head1 EXAMPLES
+
+=head2 EXAMPLE
+
+=for comment filename=get_constant_login.pl
+
+ use strict;
+ use warnings;
+
+ use Data::Const::Login;
+
+ my $obj = Data::Const::Login->new;
+ my $login = $obj->data;
+
+ print 'Login name: '.$login->login_name."\n";
+ print 'Hash type: '.$login->hash_type->name."\n";
+
+ # Output:
+ # Login name: demo
+ # Hash type: SHA-512
+
+=head1 DEPENDENCIES
+
+L<Class::Utils>,
+L<Data::Const>,
+L<Data::Const::HashType>,
+L<Data::Login>,
+L<DateTime>,
+L<Digest>,
+L<English>,
+L<Error::Pure>,
+L<Mo::utils>,
+L<Mo::utils::Hash>,
+L<Readonly>.
+
+=head1 SEE ALSO
+
+=over
+
+=item L<Data::Const>
+
+Abstract base class for constant data objects.
+
+=item L<Data::Login>
+
+Data object returned by the C<data> method.
+
+=back
+
+=head1 REPOSITORY
+
+L<https://github.com/michal-josef-spacek/Data-Const-Login>
+
+=head1 AUTHOR
+
+Michal Josef Špaček L<mailto:skim@cpan.org>
+
+L<http://skim.cz>
+
+=head1 LICENSE AND COPYRIGHT
+
+© 2025 Michal Josef Špaček
+
+BSD 2-Clause License
+
+=head1 VERSION
+
+0.02
+
+=cut

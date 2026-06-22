@@ -1,0 +1,101 @@
+NAME
+    Data::Const::Login - Constant data for Data::Login.
+
+SYNOPSIS
+     use Data::Const::Login;
+
+     my $obj = Data::Const::Login->new(%params);
+     my $login = $obj->data;
+
+DESCRIPTION
+    This module provides constant login data as a Data::Login instance. By
+    default it returns a demo login with a password hash created from the
+    configured hash type.
+
+METHODS
+  "new"
+     my $obj = Data::Const::Login->new(%params);
+
+    Constructor.
+
+    *       "input_data_struct"
+
+            Input data structure for processing. Only valid key is
+            "hash_type".
+
+            Default value is hash reference with key "hash_type" containing
+            the result of "data" in Data::Const::HashType.
+
+    Returns instance of object.
+
+  "data"
+     my $login = $obj->data;
+
+    Get demo data login structure.
+
+    Returns Data::Login instance.
+
+ERRORS
+     new():
+             From Class::Utils::set_params():
+                     Unknown parameter '%s'.
+
+             From Mo::utils::Hash:
+                     Parameter 'input_data_struct' must be a hash.
+                             Value: %s
+                             Reference: %s
+                     Parameter 'input_data_struct' doesn't contain keys ('hash_type').
+
+             From Mo::utils:
+                     Parameter 'hash_type' must be a 'Data::HashType' object.
+                             Value: %s
+                             Reference: %s
+
+     data():
+             Cannot use hash type '%s'.
+                     Error: %s
+
+EXAMPLES
+  EXAMPLE
+     use strict;
+     use warnings;
+
+     use Data::Const::Login;
+
+     my $obj = Data::Const::Login->new;
+     my $login = $obj->data;
+
+     print 'Login name: '.$login->login_name."\n";
+     print 'Hash type: '.$login->hash_type->name."\n";
+
+     # Output:
+     # Login name: demo
+     # Hash type: SHA-512
+
+DEPENDENCIES
+    Class::Utils, Data::Const, Data::Const::HashType, Data::Login, DateTime,
+    Digest, English, Error::Pure, Mo::utils, Mo::utils::Hash, Readonly.
+
+SEE ALSO
+    Data::Const
+        Abstract base class for constant data objects.
+
+    Data::Login
+        Data object returned by the "data" method.
+
+REPOSITORY
+    <https://github.com/michal-josef-spacek/Data-Const-Login>
+
+AUTHOR
+    Michal Josef Špaček <mailto:skim@cpan.org>
+
+    <http://skim.cz>
+
+LICENSE AND COPYRIGHT
+    © 2025 Michal Josef Špaček
+
+    BSD 2-Clause License
+
+VERSION
+    0.02
+
